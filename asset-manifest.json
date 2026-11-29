@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.070fe764.css",
-    "main.js": "/static/js/main.c20ff1e3.js",
+    "main.css": "/static/css/main.8aa76a29.css",
+    "main.js": "/static/js/main.b88edfc0.js",
     "static/js/488.1ec0a098.chunk.js": "/static/js/488.1ec0a098.chunk.js",
     "static/media/rolyArmadillo.htm": "/static/media/rolyArmadillo.e03f6a03f9ee9c21f1ce.htm",
     "static/media/appStore.png": "/static/media/appStore.e30b8c7a7b438e8237ab.png",
@@ -106,12 +106,12 @@
     "static/media/plugin-orientation.md": "/static/media/plugin-orientation.3be9b937e07db95bff94.md",
     "static/media/plugin-androidPreview.md": "/static/media/plugin-androidPreview.5c3b040423a9db36a133.md",
     "static/media/plugin-passkit.md": "/static/media/plugin-passkit.beb8d3f839be8faaeae3.md",
-    "main.070fe764.css.map": "/static/css/main.070fe764.css.map",
-    "main.c20ff1e3.js.map": "/static/js/main.c20ff1e3.js.map",
+    "main.8aa76a29.css.map": "/static/css/main.8aa76a29.css.map",
+    "main.b88edfc0.js.map": "/static/js/main.b88edfc0.js.map",
     "488.1ec0a098.chunk.js.map": "/static/js/488.1ec0a098.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.070fe764.css",
-    "static/js/main.c20ff1e3.js"
+    "static/css/main.8aa76a29.css",
+    "static/js/main.b88edfc0.js"
   ]
 }
