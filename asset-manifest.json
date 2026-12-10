@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/static/css/main.8aa76a29.css",
-    "main.js": "/static/js/main.b88edfc0.js",
-    "static/js/488.1ec0a098.chunk.js": "/static/js/488.1ec0a098.chunk.js",
+    "main.js": "/static/js/main.06762132.js",
+    "static/js/912.e1a2fcdc.chunk.js": "/static/js/912.e1a2fcdc.chunk.js",
     "static/media/rolyArmadillo.htm": "/static/media/rolyArmadillo.e03f6a03f9ee9c21f1ce.htm",
     "static/media/appStore.png": "/static/media/appStore.e30b8c7a7b438e8237ab.png",
     "static/media/mylogo.png": "/static/media/mylogo.4c4d9173aa3153cfc0b6.png",
@@ -18,6 +18,7 @@
     "static/media/plugin-firebaseAuth.md": "/static/media/plugin-firebaseAuth.f60398e500bc5997d9a9.md",
     "static/media/plugin-firebaseInAppMessaging.md": "/static/media/plugin-firebaseInAppMessaging.45977d3e9f3c1cdaf499.md",
     "static/media/plugin-firebaseAI.md": "/static/media/plugin-firebaseAI.84d96e94f2408303d448.md",
+    "static/media/voltBall.md": "/static/media/voltBall.d2dd03d40ae20a86619f.md",
     "static/media/plugin-onesignal.md": "/static/media/plugin-onesignal.3a66a551bd93eed4bc74.md",
     "static/media/plugin-firebaseLegacy.md": "/static/media/plugin-firebaseLegacy.25fb2691c5155d124f05.md",
     "static/media/listbud.htm": "/static/media/listbud.40ba414521fa13126827.htm",
@@ -26,7 +27,6 @@
     "static/media/plugin-firebaseAppCheck.md": "/static/media/plugin-firebaseAppCheck.be8aae3e5e50f1893063.md",
     "static/media/runRoly.htm": "/static/media/runRoly.81f8dc07e793e067a6b3.htm",
     "static/media/notesOnWatch.htm": "/static/media/notesOnWatch.0b61c6a1312434bd40d6.htm",
-    "static/media/voltBall.md": "/static/media/voltBall.039becebcee57a5b22e8.md",
     "static/media/plugin-googleSignIn.md": "/static/media/plugin-googleSignIn.8eacd64fbd58ee5d2fff.md",
     "static/media/plugin-firebaseDynamicLinks.md": "/static/media/plugin-firebaseDynamicLinks.29954b956b55deb1fbad.md",
     "static/media/tableTrivia.htm": "/static/media/tableTrivia.2816f1f8d99967299c19.htm",
@@ -107,11 +107,11 @@
     "static/media/plugin-androidPreview.md": "/static/media/plugin-androidPreview.5c3b040423a9db36a133.md",
     "static/media/plugin-passkit.md": "/static/media/plugin-passkit.beb8d3f839be8faaeae3.md",
     "main.8aa76a29.css.map": "/static/css/main.8aa76a29.css.map",
-    "main.b88edfc0.js.map": "/static/js/main.b88edfc0.js.map",
-    "488.1ec0a098.chunk.js.map": "/static/js/488.1ec0a098.chunk.js.map"
+    "main.06762132.js.map": "/static/js/main.06762132.js.map",
+    "912.e1a2fcdc.chunk.js.map": "/static/js/912.e1a2fcdc.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8aa76a29.css",
-    "static/js/main.b88edfc0.js"
+    "static/js/main.06762132.js"
   ]
 }
