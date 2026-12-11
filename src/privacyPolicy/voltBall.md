@@ -4,13 +4,14 @@ This privacy policy applies to the Volt Ball app (hereby referred to as "Applica
 
 **Summary**
 
-Volt Ball has no accounts, no advertising, no in-app purchases and no analytics. If you only ever play by yourself, against the computer, or with a second player on the same device, the Application sends nothing off your device at all.
+Volt Ball has no accounts, no advertising and no in-app purchases. It does not ask for your name, email address or any other personal detail.
 
-Information leaves your device in only two situations, both described below: when you choose to play an ONLINE match, and when Apple's iCloud syncs your saved progress to your own Apple ID.
+Information leaves your device in only three situations, all described below: anonymous gameplay statistics sent through Google Analytics for Firebase on iPhone, iPad and Apple TV, when you choose to play an ONLINE match, and when Apple's iCloud syncs your saved progress to your own Apple ID.
 
 **Information Collection and Use**
 
-*   **Offline play.** Playing against the computer or against a second player on the same device requires no network connection and transmits no information.
+*   **Offline play.** Playing against the computer or against a second player on the same device requires no network connection. Apart from the anonymous gameplay statistics described next, it transmits no information.
+*   **Gameplay analytics.** On iPhone, iPad and Apple TV the Application uses Google Analytics for Firebase to understand how the game is played. This records which mode, arena and difficulty was played and how the match went (win or loss, score, longest rally, coins earned), tutorial progress, what coins were spent on, achievements unlocked, whether the invite-a-friend button was used (never the room code or the message), and whether the system rating prompt was requested. Google Analytics also records, on its own, an app-instance identifier (a random identifier for this installation), your device model, operating system version, app version, language, session length, and an approximate country or region derived from your IP address. Your IP address is not stored by Google Analytics. No names, room codes, online player identifiers or free text are ever sent. The Mac version does not include analytics.
 *   **Your settings and progress** — coins, unlocked colours, unlocked arena styles, difficulty and audio preferences — are stored on your own device. The Service Provider does not receive or store a copy of them.
 *   **Online matches.** When you choose ONLINE, the Application uses Unity Gaming Services to connect you to another player. This requires an anonymous sign-in, which creates a randomly generated player identifier that is not linked to your name, email address, Apple ID or any other personal detail. Your device's Internet Protocol (IP) address is processed by Unity's relay servers in order to route match traffic between the two players, as any online game must do.
 *   **Choosing a nearby server.** Also during online play only, Unity measures the connection quality between your device and its server regions so the match can use the closest one. This derives an approximate region from your IP address. The Application never uses your device's GPS or location services and never asks you for location permission; it cannot see your street, town or precise position.
@@ -24,10 +25,11 @@ If you are signed in to iCloud, the Application uses Apple's iCloud key-value st
 
 **Third Party Access**
 
-The Application does not use any advertising network, analytics service or tracking service. No data is transmitted to external services for advertising, profiling or measurement.
+The Application does not use any advertising network or tracking service. No data is transmitted to external services for advertising or profiling, and the analytics data is not used for advertising or ad personalisation.
 
 The Application uses the following third-party services, which have their own privacy policies describing how they handle data:
 
+*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy) — anonymous gameplay statistics on iPhone, iPad and Apple TV (see also [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites))
 *   [Unity Gaming Services](https://unity.com/legal/privacy-policy) — used only for online multiplayer (anonymous sign-in, match relay and match listings)
 *   [Apple iCloud](https://www.apple.com/legal/privacy/) — used only to sync your saved progress to your own Apple ID
 
@@ -38,11 +40,11 @@ The Service Provider may disclose information:
 
 **Opt-Out Rights**
 
-You can avoid all network data processing simply by not using the ONLINE mode; every other mode works entirely offline. You can stop iCloud syncing by turning iCloud off for Volt Ball in your device settings. You can stop all collection of information by uninstalling the Application, using the standard uninstall process available on your device or through the app marketplace.
+You can avoid online-match data processing simply by not using the ONLINE mode; every other mode can be played offline. You can turn gameplay statistics off at any time inside the Application: open Settings and set SHARE USAGE DATA to OFF, which stops all analytics collection on that device. Gameplay statistics are also not sent while your device has no network connection, and you can reset the analytics identifier by deleting and reinstalling the Application. You can stop iCloud syncing by turning iCloud off for Volt Ball in your device settings. You can stop all collection of information by uninstalling the Application, using the standard uninstall process available on your device or through the app marketplace.
 
 **Data Retention Policy**
 
-The Service Provider does not operate a server that stores your data, so there is no account or profile held about you. Your settings and progress remain on your device, and in your own iCloud account, until you delete the Application or clear that data. Anonymous online-match records held by Unity Gaming Services are retained according to Unity's own policy, linked above. If you have questions about data associated with the Application, please contact scottrules44@gmail.com and the Service Provider will respond in a reasonable time.
+The Service Provider does not operate a server that stores your data, so there is no account or profile held about you. Your settings and progress remain on your device, and in your own iCloud account, until you delete the Application or clear that data. Anonymous online-match records held by Unity Gaming Services are retained according to Unity's own policy, linked above. Analytics data is held by Google Analytics in line with the retention period set for the Application's analytics property (at most 14 months for event-level data) and is then deleted automatically. If you have questions about data associated with the Application, please contact scottrules44@gmail.com and the Service Provider will respond in a reasonable time.
 
 **Children**
 
@@ -58,7 +60,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-07-29
+This privacy policy is effective as of 2026-12-10
 
 **Your Consent**
 
