@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.8aa76a29.css",
-    "main.js": "/static/js/main.06762132.js",
+    "main.js": "/static/js/main.d58cf25f.js",
     "static/js/912.e1a2fcdc.chunk.js": "/static/js/912.e1a2fcdc.chunk.js",
     "static/media/rolyArmadillo.htm": "/static/media/rolyArmadillo.e03f6a03f9ee9c21f1ce.htm",
     "static/media/appStore.png": "/static/media/appStore.e30b8c7a7b438e8237ab.png",
@@ -10,6 +10,7 @@
     "static/media/plugin-gamecenter-old.md": "/static/media/plugin-gamecenter-old.c1c248af65716dc3bb8e.md",
     "static/media/googlePlay.png": "/static/media/googlePlay.fb8308a84de42fb9d9ca.png",
     "static/media/plugin-revenuecat.md": "/static/media/plugin-revenuecat.2b47fe00321af9e47027.md",
+    "static/media/voltBall.md": "/static/media/voltBall.e82eaee36a797e2821cb.md",
     "static/media/plugin-ironSource.md": "/static/media/plugin-ironSource.7df07c7c4e9e7692a740.md",
     "static/media/plugin-enterpriseAI.md": "/static/media/plugin-enterpriseAI.ff13b0fd341adb9bac05.md",
     "static/media/plugin-webView2.md": "/static/media/plugin-webView2.1899e21b0e5c874a1318.md",
@@ -18,7 +19,6 @@
     "static/media/plugin-firebaseAuth.md": "/static/media/plugin-firebaseAuth.f60398e500bc5997d9a9.md",
     "static/media/plugin-firebaseInAppMessaging.md": "/static/media/plugin-firebaseInAppMessaging.45977d3e9f3c1cdaf499.md",
     "static/media/plugin-firebaseAI.md": "/static/media/plugin-firebaseAI.84d96e94f2408303d448.md",
-    "static/media/voltBall.md": "/static/media/voltBall.169c3e69712990e7790f.md",
     "static/media/plugin-onesignal.md": "/static/media/plugin-onesignal.3a66a551bd93eed4bc74.md",
     "static/media/plugin-firebaseLegacy.md": "/static/media/plugin-firebaseLegacy.25fb2691c5155d124f05.md",
     "static/media/listbud.htm": "/static/media/listbud.40ba414521fa13126827.htm",
@@ -107,11 +107,11 @@
     "static/media/plugin-androidPreview.md": "/static/media/plugin-androidPreview.5c3b040423a9db36a133.md",
     "static/media/plugin-passkit.md": "/static/media/plugin-passkit.beb8d3f839be8faaeae3.md",
     "main.8aa76a29.css.map": "/static/css/main.8aa76a29.css.map",
-    "main.06762132.js.map": "/static/js/main.06762132.js.map",
+    "main.d58cf25f.js.map": "/static/js/main.d58cf25f.js.map",
     "912.e1a2fcdc.chunk.js.map": "/static/js/912.e1a2fcdc.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8aa76a29.css",
-    "static/js/main.06762132.js"
+    "static/js/main.d58cf25f.js"
   ]
 }
